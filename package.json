@@ -1,0 +1,29 @@
+{
+  "name": "ileads-portal-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "demo": "node src/demo.js",
+    "test": "node --import ./src/tz.js --import ./src/front-register.js --test --test-concurrency=3 \"test/*.test.js\"",
+    "e2e": "node e2e/flows.js",
+    "reset-link": "node src/reset-link.js",
+    "backup": "node src/backup.js",
+    "restore": "node src/restore.js",
+    "package": "node scripts/package.js"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.1.6",
+    "@fastify/helmet": "^13.2.1",
+    "@fastify/static": "^11.0.0",
+    "fastify": "^5.12.10"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
