@@ -1,25 +1,25 @@
 export const STAGES = {
-  new: { label: 'New Leads', color: '#5B6B7A', icon: 'inbox', desc: 'Fresh leads waiting for the first call.' },
-  unq: { label: 'Unqualified', color: '#7C8693', icon: 'xcircle', desc: 'No response, not interested, to try again, or junk.' },
-  pro: { label: 'Prospects', color: '#2F6BDB', icon: 'usercheck', desc: 'Spoke to the lead — interested, asked for a callback, or on hold.' },
-  opp: { label: 'Opportunities', color: '#6E4BD8', icon: 'flame', desc: 'Hot leads ready to move, and booked appointments.' },
-  pipe: { label: 'Pipeline', color: '#B23A8A', icon: 'layers', desc: 'Quotation shared and follow-ups in progress.' },
-  won: { label: 'Conversion', color: '#0F6B5C', icon: 'trophy', desc: 'Deals closed and won.' },
+  new: { label: 'New Leads', color: '#5B7C99', icon: 'inbox', desc: 'Fresh leads waiting for the first call.' },
+  unq: { label: 'Unqualified', color: '#7C93A3', icon: 'xcircle', desc: 'No response, not interested, to try again, or junk.' },
+  pro: { label: 'Prospects', color: '#1A6EAE', icon: 'usercheck', desc: 'Spoke to the lead — interested, asked for a callback, or on hold.' },
+  opp: { label: 'Opportunities', color: '#1878B4', icon: 'flame', desc: 'Hot leads ready to move, and booked appointments.' },
+  pipe: { label: 'Pipeline', color: '#148A66', icon: 'layers', desc: 'Quotation shared and follow-ups in progress.' },
+  won: { label: 'Conversion', color: '#0F6B94', icon: 'trophy', desc: 'Deals closed and won.' },
 };
 export const STATUS = {
-  new: { label: 'New', stage: 'new', color: '#5B6B7A', hint: 'Not called yet' },
-  rnr: { label: 'RNR', stage: 'unq', color: '#5B6B7A', hint: 'Ring, no response' },
-  notint: { label: 'Not Interested', stage: 'unq', color: '#9A5B3F', hint: 'Said no — reason recorded' },
-  reattempt: { label: 'Re-attempt', stage: 'unq', color: '#4F7A99', hint: 'Try again at a set time' },
-  junk: { label: 'Junk', stage: 'unq', color: '#3F4A57', hint: 'Invalid, fake, duplicate or out of area' },
-  interested: { label: 'Interested', stage: 'pro', color: '#2F6BDB', hint: 'Wants details' },
-  callback: { label: 'Callback', stage: 'pro', color: '#1F86C7', hint: 'Asked for a call at a set time' },
-  hold: { label: 'Hold', stage: 'pro', color: '#5A6FB0', hint: 'Paused until a date' },
-  hot: { label: 'Hot Lead', stage: 'opp', color: '#6E4BD8', hint: 'Ready to move this month' },
-  appt: { label: 'Appointment', stage: 'opp', color: '#8A4FD0', hint: 'Meeting or site visit booked' },
-  quoted: { label: 'Quotation Shared', stage: 'pipe', color: '#B23A8A', hint: 'Quote sent to the lead' },
-  followup: { label: 'Follow-up', stage: 'pipe', color: '#C2477A', hint: 'Chasing a decision on the quote' },
-  won: { label: 'Converted', stage: 'won', color: '#0F6B5C', hint: 'Deal won' },
+  new: { label: 'New', stage: 'new', color: '#5B7C99', hint: 'Not called yet' },
+  rnr: { label: 'RNR', stage: 'unq', color: '#5B7C99', hint: 'Ring, no response' },
+  notint: { label: 'Not Interested', stage: 'unq', color: '#8A5A42', hint: 'Said no — reason recorded' },
+  reattempt: { label: 'Re-attempt', stage: 'unq', color: '#3D6F90', hint: 'Try again at a set time' },
+  junk: { label: 'Junk', stage: 'unq', color: '#3A4E5C', hint: 'Invalid, fake, duplicate or out of area' },
+  interested: { label: 'Interested', stage: 'pro', color: '#1A6EAE', hint: 'Wants details' },
+  callback: { label: 'Callback', stage: 'pro', color: '#1878B4', hint: 'Asked for a call at a set time' },
+  hold: { label: 'Hold', stage: 'pro', color: '#4A6784', hint: 'Paused until a date' },
+  hot: { label: 'Hot Lead', stage: 'opp', color: '#146A9A', hint: 'Ready to move this month' },
+  appt: { label: 'Appointment', stage: 'opp', color: '#1878A0', hint: 'Meeting or site visit booked' },
+  quoted: { label: 'Quotation Shared', stage: 'pipe', color: '#148A66', hint: 'Quote sent to the lead' },
+  followup: { label: 'Follow-up', stage: 'pipe', color: '#0E7A56', hint: 'Chasing a decision on the quote' },
+  won: { label: 'Converted', stage: 'won', color: '#0F6B94', hint: 'Deal won' },
 };
 export const GROUPS = {
   new: ['new'],
@@ -33,7 +33,7 @@ export const TEMPS = {
   hot: { label: 'Hot', color: '#E03131', meaning: 'Ready to buy · act today' },
   warm: { label: 'Warm', color: '#EE6A12', meaning: 'Interested · follow up this week' },
   cool: { label: 'Cool', color: '#D9A200', meaning: 'Slow · keep in touch' },
-  cold: { label: 'Cold', color: '#2B9348', meaning: 'Low intent · no rush' },
+  cold: { label: 'Cold', color: '#1AAE78', meaning: 'Low intent · no rush' },
 };
 export const SOURCES = [
   'Website', 'Meta Lead Ads', 'Google Ads', 'Google Sheets', 'IndiaMART', 'Justdial', 'WhatsApp', 'Referral',
@@ -42,11 +42,11 @@ export const SOURCES = [
 ];
 export const PAY = { advance: 'Advance received', full: 'Fully paid', pending: 'Payment pending' };
 export const APPT_TYPES = {
-  site: { label: 'Site visit', color: '#6E4BD8' },
-  office: { label: 'Office meeting', color: '#2F6BDB' },
-  video: { label: 'Video call', color: '#0E8A9A' },
-  phone: { label: 'Phone call', color: '#B23A8A' },
-  demo: { label: 'Product demo', color: '#EE6A12' },
+  site: { label: 'Site visit', color: '#1878B4' },
+  office: { label: 'Office meeting', color: '#1A6EAE' },
+  video: { label: 'Video call', color: '#148A66' },
+  phone: { label: 'Phone call', color: '#2E8FCF' },
+  demo: { label: 'Product demo', color: '#1AAE78' },
 };
 export const APPT_ST = {
   scheduled: { label: 'Scheduled', cls: 'info' },

@@ -87,7 +87,7 @@ export function authRoutes(app, { db, config, log, pending }) {
       const rev = bumpRev(db);
       const uid = nextId(db, 'next_user', 'u');
       db.prepare('INSERT INTO users (id, rev, name, role, phone, email, active, color, target, pass_salt, pass_hash) VALUES (?, ?, ?, ?, ?, ?, 1, ?, 0, ?, ?)')
-        .run(uid, rev, name, 'admin', phone, email, '#0F6B5C', salt, hash);
+        .run(uid, rev, name, 'admin', phone, email, '#3E9BE1', salt, hash);
       setSetting(db, 'company', { ...getSetting(db, 'company'), name: companyName }, rev);
       db.prepare("DELETE FROM meta WHERE key = 'setup_hash'").run();
       setMeta(db, 'setup_at', now());

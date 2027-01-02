@@ -51,4 +51,4 @@ export const EMAIL = {
 
 export const COMPANY = { name: '', address: '', phone: '', email: '', gstin: '' };
 
-export const USER_COLORS = ['#0E8A9A', '#6E4BD8', '#C2477A', '#B98200'];
+export const USER_COLORS = ['#3E9BE1', '#7BE4BB', '#1A6EAE', '#2E8FCF'];
